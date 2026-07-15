@@ -1,0 +1,13 @@
+[
+    {
+        "name": "Sree Rama Bhatter",
+        "email": "bsrama1803@gmail.com",
+        "password": "$2b$12$e4wlwgG3WZspDuVHEMG7sevEDO4LfOeXTM2tDAJoIpSPaQydbC4tq",
+        "role": "Student",
+        "department": "CSE(DATA SCIENCE)",
+        "phone": "8688991825",
+        "theme": "dark",
+        "notifications": true,
+        "id": 1
+    }
+]

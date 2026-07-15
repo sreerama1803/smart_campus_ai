@@ -1,0 +1,14 @@
+# Core Dependencies
+streamlit
+python-dotenv
+bcrypt
+plotly
+pandas
+numpy
+requests
+Pillow
+
+# Optional LLM API Clients (Uncomment to install if Python >= 3.9)
+# groq
+# openai
+# google-generativeai

@@ -1,0 +1,32 @@
+[
+    {
+        "email": "bsrama1803@gmail.com",
+        "action": "Registration",
+        "details": "New user account registered for Sree Rama Bhatter as Student",
+        "timestamp": "2026-07-14 22:28:55"
+    },
+    {
+        "email": "bsrama1803@gmail.com",
+        "action": "Login",
+        "details": "Successfully logged in (role: Student)",
+        "timestamp": "2026-07-14 22:32:06"
+    },
+    {
+        "email": "bsrama1803@gmail.com",
+        "action": "Logout",
+        "details": "User logged out successfully",
+        "timestamp": "2026-07-14 22:33:25"
+    },
+    {
+        "email": "bsrama1803@gmail.com",
+        "action": "Login",
+        "details": "Successfully logged in (role: Student)",
+        "timestamp": "2026-07-14 22:33:48"
+    },
+    {
+        "email": "bsrama1803@gmail.com",
+        "action": "Login",
+        "details": "Successfully logged in (role: Student)",
+        "timestamp": "2026-07-15 10:22:23"
+    }
+]
